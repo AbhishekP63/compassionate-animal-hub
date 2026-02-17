@@ -1,0 +1,18 @@
+{
+  "name": "compassionate-animal-hub",
+  "version": "1.0.0",
+  "description": "A compassionate platform for animal rescue and adoption",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "cd server && node server.js",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["animal", "rescue", "adoption", "compassion"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
